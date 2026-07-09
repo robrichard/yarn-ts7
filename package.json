@@ -1,0 +1,11 @@
+{
+  "name": "yarn-ts7",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "packageManager": "yarn@4.17.1",
+  "devDependencies": {
+    "@typescript/native": "npm:typescript@~7.0.2",
+    "typescript": "npm:@typescript/typescript6@~6.0.2"
+  }
+}
